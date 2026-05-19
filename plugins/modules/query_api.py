@@ -113,7 +113,7 @@ def main():
     module = AnsibleModule(
         argument_spec=dict(
             # required
-            access_id=dict(required=True, type="str"),
+            access_id=dict(required=True, type="str", no_log=True),
             access_key=dict(required=True, type="str", no_log=True),
             portal=dict(required=True, type="str"),
             record_type=dict(required=True, type="str", choices=['alerts', 'events', 'insights']),
