@@ -134,3 +134,15 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Security and editor artifacts
+.env.*
+*.pem
+*.key
+*.crt
+vault_pass*
+credentials*
+*.retry
+.vscode/
+.DS_Store
+.venv/
