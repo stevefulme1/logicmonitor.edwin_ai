@@ -1,20 +1,15 @@
 # Security Policy
 
-This repository goes through static code analysis and manual review for security issues/vulnerabilities.
-
-## Reporting Process
-
-Please [report an issue][create-issue] if there is an issue or security vulnerability.
-The maintainers of this project will review.
-
-Please include the following information:
-- A description of the vulnerability and potential impact.
-- A PoC (Proof of Concept) or steps to reproduce.
-- The affected software versions.
-
 ## Supported Versions
 
-Only the latest release of the `main` branch is supported.
+Ansible applies security fixes according to the 3-versions-back support
+policy. Please find more information in [our docs](
+https://docs.ansible.com/ansible/devel/reference_appendices/release_and_maintenance.html#release-status
+).
 
-[create-issue]: https://github.com/logicmonitor/logicmonitor.edwin_ai/issues/new
+## Reporting a Vulnerability
 
+We encourage responsible disclosure practices for security
+vulnerabilities. Please read our [policies for reporting bugs](
+https://docs.ansible.com/ansible/devel/community/reporting_bugs_and_features.html#reporting-a-bug
+) if you want to report a security issue that might affect Ansible.
